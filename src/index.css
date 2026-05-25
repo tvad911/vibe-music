@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* Modern, ultra-refined custom scrollbars for the application */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.15);
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(233, 84, 32, 0.65); /* Elegant orange hovering */
+}
+
+/* Light mode overrides for nice contrast */
+.light ::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.08);
+}
+.light ::-webkit-scrollbar-thumb:hover {
+  background: rgba(233, 84, 32, 0.55);
+}
+
+/* Smooth scrolling for general containers */
+.smooth-scroll {
+  scroll-behavior: smooth;
+}

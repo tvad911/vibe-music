@@ -1,0 +1,6 @@
+{
+  "name": "Vibe Media Player",
+  "description": "Phần mềm nghe nhạc và xem video đỉnh cao trên Ubuntu, tối ưu hóa giao diện Yaru, điều chỉnh Equalizer, quản lý thư viện và chỉnh sửa Meta-tags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
